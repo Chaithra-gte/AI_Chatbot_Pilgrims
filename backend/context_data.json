@@ -1,0 +1,42 @@
+{
+  "temples": [
+    {
+      "name": "Shri Kedarnath Dham",
+      "location": "Uttarakhand, India",
+      "helpline": "108 (Medical), 112 (Police), 01364-233308",
+      "info": "Kedarnath Temple is dedicated to Lord Shiva. It is one of the twelve Jyotirlingas of Lord Shiva.",
+      "darshan": "Morning Darshan starts from 6:00 AM. Evening Aarti is at 6:30 PM.",
+      "booking_official": "https://badrinath-kedarnath.gov.in/",
+      "accommodation": "Available at GMVN guest houses and local hotels."
+    },
+    {
+      "name": "Shri Badrinath Dham",
+      "location": "Uttarakhand, India",
+      "helpline": "108 (Medical), 112 (Police), 01389-222335",
+      "info": "Badrinath Temple is dedicated to Lord Vishnu. It is one of the Char Dham pilgrimage sites.",
+      "darshan": "Timings: 4:30 AM to 1:00 PM and 4:00 PM to 9:00 PM.",
+      "booking_official": "https://badrinath-kedarnath.gov.in/",
+      "accommodation": "GMVN rest houses, Dharamshalas, and private hotels."
+    },
+    {
+      "name": "Shri Mata Vaishno Devi",
+      "location": "Katra, Jammu & Kashmir",
+      "helpline": "108 (Medical), 01991-232125 (Police)",
+      "info": "Vaishno Devi Temple is a holy cave dedicated to the Mother Goddess.",
+      "darshan": "Open 24/7, but Yatra registration is required.",
+      "booking_official": "https://www.maavaishnodevi.org/",
+      "accommodation": "Available at Katra, Adhkuwari, and Bhawan through SMVDSB."
+    }
+  ],
+  "general_info": {
+    "dress_code": "Devotees are advised to wear traditional and modest clothing. For men, dhotis or pyjamas with a shirt are recommended. For women, sarees or salwar kameez with a dupatta are appropriate. Avoid wearing shorts or revealing clothes within temple premises.",
+    "travel_tips": "Always check weather conditions before traveling to high-altitude temples like Kedarnath. Carry warm clothing and necessary medicines.",
+    "documentation": "Keep your ticket and ID proof handy for Darshan and Seva bookings."
+  },
+  "general_safety": {
+    "police": "112",
+    "ambulance": "108",
+    "disaster_management": "0135-2710334",
+    "emergency_advice": "In case of emergency, stay calm. Contact the nearest temple authority or use the helpline numbers provided."
+  }
+}
